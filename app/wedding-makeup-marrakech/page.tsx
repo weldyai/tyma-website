@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     type: "website",
     url: PAGE_URL,
     title: "Wedding Makeup Artist Marrakech — Destination Wedding | Tyma",
-    description: "Professional bridal makeup artist for destination weddings in Marrakech, Morocco. Trial included, long-lasting results built for the full wedding day.",
+    description: "Professional bridal makeup artist for destination weddings in Marrakech, Morocco. Long-lasting results built for the full wedding day.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Tyma — Wedding Makeup Artist Marrakech" }],
   },
 };
@@ -42,7 +42,6 @@ const breadcrumbLd = {
 
 const FAQS = [
   { q: "Is Tyma available for destination weddings in Marrakech?", a: "Yes, Tyma is available in Marrakech for destination weddings, including riad and hotel weddings." },
-  { q: "Is a trial session included?", a: "Yes, a trial session of about 2h is included so the look can be perfected under different lighting before your wedding day." },
   { q: "How long does the bridal makeup last?", a: "The makeup is built to last 12 to 16 hours, through heat, dancing and long wedding days." },
 ];
 
@@ -77,7 +76,7 @@ export default function MarrakechPage() {
               <p className="text-base leading-relaxed max-w-2xl mb-8" style={{ color: "var(--t1)" }}>
                 Tyma is a professional makeup artist with 11+ years of experience, available in Marrakech
                 for destination weddings. Over 500 brides styled, rated 4.8/5 on Google (44 reviews).
-                Trial session included, long-lasting makeup built to withstand heat and long celebration
+                Long-lasting makeup built to withstand heat and long celebration
                 hours — from morning to the last dance.
               </p>
               <div className="flex flex-wrap gap-3">
@@ -97,7 +96,6 @@ export default function MarrakechPage() {
                   { title: "Built for Marrakech heat", text: "Long-lasting, waterproof, HD products designed to hold through heat, dancing and long wedding days — 12 to 16 hours of wear." },
                   { title: "Moroccan bridal expertise", text: "Full mastery of traditional Moroccan bridal codes — keswa, takchita, multiple outfit changes throughout the night." },
                   { title: "Modern glam or traditional", text: "From soft natural glam to rich oriental glamour — a look tailored to your style, available for riad and hotel weddings." },
-                  { title: "Trial before the big day", text: "A trial session (~2h) to perfect the look under different lighting before your wedding day." },
                 ].map((f) => (
                   <div key={f.title} className="service-card !p-6 !rounded-2xl">
                     <h3 className="text-base font-semibold mb-2" style={{ color: "var(--t0)", fontFamily: "var(--font-display)" }}>{f.title}</h3>

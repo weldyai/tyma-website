@@ -10,13 +10,13 @@ const PAGE_URL = `${SITE_URL}/maquillage-mariage-rabat`;
 export const metadata: Metadata = {
   title: "Makeup Artist Rabat — Maquillage Mariée",
   description:
-    "Tyma, makeup artist professionnelle, se déplace à Rabat pour votre mariage. Essai inclus, keswa et takchita, 11+ ans d'expérience, 500+ mariées, note 4,8/5 sur Google.",
+    "Tyma, makeup artist professionnelle, se déplace à Rabat pour votre mariage. Keswa et takchita, 11+ ans d'expérience, 500+ mariées, note 4,8/5 sur Google.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     url: PAGE_URL,
     title: "Makeup Artist Rabat — Maquillage Mariée | Tyma",
-    description: "Makeup artist professionnelle disponible à Rabat pour votre mariage. Essai inclus, longue tenue garantie.",
+    description: "Makeup artist professionnelle disponible à Rabat pour votre mariage. Longue tenue garantie.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Tyma — Makeup Artist Rabat" }],
   },
 };
@@ -41,7 +41,6 @@ const breadcrumbLd = {
 };
 
 const FAQS = [
-  { q: "Combien de temps dure l'essai maquillage mariée ?", a: "La séance d'essai dure environ 2h. Elle permet d'ajuster le look sous différentes lumières avant le jour J." },
   { q: "Tyma se déplace-t-elle à Rabat ?", a: "Oui, basée à Casablanca, Tyma se déplace à Rabat, Salé et Témara, à domicile ou sur le lieu de l'événement." },
   { q: "Combien de temps tient le maquillage de mariée ?", a: "Le maquillage est conçu pour tenir de 12 à 16h, de quoi traverser une longue journée de mariage traditionnel." },
 ];
@@ -76,7 +75,7 @@ export default function RabatPage() {
             <p className="text-base leading-relaxed max-w-2xl mb-8" style={{ color: "var(--t1)" }}>
               Basée à Casablanca, Tyma se déplace régulièrement à Rabat pour le maquillage de mariée.
               Plus de 11 ans d&apos;expérience, plus de 500 mariées sublimées, note 4,8/5 sur Google (44 avis).
-              Essai inclus, maquillage longue tenue conçu pour résister 12 à 16h, parfait pour les longues
+              Maquillage longue tenue conçu pour résister 12 à 16h, parfait pour les longues
               journées de mariage traditionnel.
             </p>
             <div className="flex flex-wrap gap-3">
@@ -96,7 +95,6 @@ export default function RabatPage() {
                 { title: "Déplacement à Rabat et environs", text: "Studio à domicile ou sur le lieu de l'événement, à Rabat, Salé et Témara. Frais de déplacement selon la distance." },
                 { title: "Maîtrise du mariage marocain traditionnel", text: "Keswa, takchita, changements de tenues et codes de la mariée marocaine parfaitement maîtrisés." },
                 { title: "Deux styles au choix", text: "Glamour oriental chargé et nacré, ou soft glam naturel et lumineux — selon votre personnalité." },
-                { title: "Essai avant le jour J", text: "Séance d'essai (~2h) pour ajuster le look sous différentes lumières avant le grand jour." },
               ].map((f) => (
                 <div key={f.title} className="service-card !p-6 !rounded-2xl">
                   <h3 className="text-base font-semibold mb-2" style={{ color: "var(--t0)", fontFamily: "var(--font-display)" }}>{f.title}</h3>

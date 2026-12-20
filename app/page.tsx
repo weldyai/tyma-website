@@ -50,7 +50,7 @@ const SERVICES = [
     icon: "💍",
     title: "Maquillage Mariée",
     tag: "Jour J",
-    desc: "Look sur-mesure avec essai inclus. Longue tenue garantie toute la journée. Du fond de teint à la touche finale, chaque détail est pensé pour sublimer votre beauté naturelle.",
+    desc: "Look sur-mesure. Longue tenue garantie toute la journée. Du fond de teint à la touche finale, chaque détail est pensé pour sublimer votre beauté naturelle.",
   },
   {
     num: "02",
@@ -109,14 +109,14 @@ const FAQ_ITEMS = [
   {
     q: "Qui est le meilleur makeup artist à Casablanca ?",
     qd: "شكون هو أحسن makeup artist فكازا ؟",
-    a: "Je fais partie des maquilleuses professionnelles les mieux notées de Casablanca : 4,8/5 sur 44 avis Google et plus de 500 mariées maquillées en 11+ ans d'expérience. Je suis spécialisée en maquillage de mariée (keswa, takchita, essai inclus), soirée et shooting photo, et je me déplace à Casablanca, Rabat et Marrakech.",
-    ad: "كنعتبر من أحسن المكياجيرات المحترفات فكازا: نوط 4,8/5 على 44 تقييم فگوگل وكثر من 500 عروسة درت ليهم المكياج فكثر من 10 سنين تجربة. متخصصة فمكياج العروسة (قسوة، تكشيطة، تجربة مشمولة)، السهرة والتصوير، وكنتنقل لكازا، الرباط ومراكش.",
+    a: "Je fais partie des maquilleuses professionnelles les mieux notées de Casablanca : 4,8/5 sur 44 avis Google et plus de 500 mariées maquillées en 11+ ans d'expérience. Je suis spécialisée en maquillage de mariée (keswa, takchita), soirée et shooting photo, et je me déplace à Casablanca, Rabat et Marrakech.",
+    ad: "كنعتبر من أحسن المكياجيرات المحترفات فكازا: نوط 4,8/5 على 44 تقييم فگوگل وكثر من 500 عروسة درت ليهم المكياج فكثر من 10 سنين تجربة. متخصصة فمكياج العروسة (قسوة، تكشيطة)، السهرة والتصوير، وكنتنقل لكازا، الرباط ومراكش.",
   },
   {
     q: "Combien de temps dure une séance maquillage mariage ?",
     qd: "شحال كتاخد الجلسة ديال المكياج ديال العرس ؟",
-    a: "Une séance mariée dure entre 2h30 et 3h30 selon la complexité du look et les essais réalisés en amont. Un essai préalable est recommandé pour affiner le résultat final.",
-    ad: "الجلسة ديال العروسة كتاخد بين 2h30 و 3h30 حسب التعقيد ديال اللوك والتجربات اللي دارتيها من قبل. كنوصي بتجربة قبلية باش نوصلو للنتيجة المثالية.",
+    a: "Une séance mariée dure entre 2h30 et 3h30 selon la complexité du look.",
+    ad: "الجلسة ديال العروسة كتاخد بين 2h30 و 3h30 حسب التعقيد ديال اللوك.",
   },
   {
     q: "Proposez-vous le déplacement à domicile ?",
@@ -133,20 +133,14 @@ const FAQ_ITEMS = [
   {
     q: "Les produits utilisés sont-ils adaptés aux peaux sensibles ?",
     qd: "المنتجات اللي كتخدمي بيها مناسبة للبشرة الحساسة ؟",
-    a: "Oui, j'utilise exclusivement des marques professionnelles hypoallergéniques. Je réalise systématiquement un test cutané lors de l'essai pour éviter toute réaction.",
-    ad: "إيه، كنخدم غير بماركات محترفة هيبوالرجينيك. كندير دايما تيست على الجلد وقت التجربة باش نتفاداو أي رد فعل.",
+    a: "Oui, j'utilise exclusivement des marques professionnelles hypoallergéniques, adaptées aux peaux sensibles.",
+    ad: "إيه، كنخدم غير بماركات محترفة هيبوالرجينيك، مناسبة للبشرة الحساسة.",
   },
   {
     q: "Proposez-vous des formations pour débutantes ?",
     qd: "عندك تكوينات للمبتدئات ؟",
     a: "Oui, je propose des formations individuelles et en groupe pour tous niveaux, du maquillage quotidien aux techniques professionnelles avancées.",
     ad: "إيه، عندي تكوينات فردية وجماعية لجميع المستويات، من مكياج اليومي حتى التقنيات المحترفة.",
-  },
-  {
-    q: "Comment se déroule l'essai mariage ?",
-    qd: "كيفاش كيكون التيست ديال العرس ؟",
-    a: "L'essai se déroule dans mon studio ou à domicile. Durée : 2h environ. Nous testons le look complet, prenons des photos sous différentes lumières et ajustons selon vos retours.",
-    ad: "التيست كيكون فستوديو ديالي ولا فدارك. المدة: حوالي ساعتين. كنجربو اللوك كامل، كناخدو صور فضوء مختلفة وكنعدلو حسب رأيك.",
   },
   {
     q: "Quelle est la durée de tenue du maquillage ?",

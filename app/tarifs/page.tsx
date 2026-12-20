@@ -9,20 +9,19 @@ const PAGE_URL = `${SITE_URL}/tarifs`;
 export const metadata: Metadata = {
   title: "Tarifs Maquillage Mariée & Événement",
   description:
-    "Tarifs des prestations de Tyma, makeup artist professionnelle au Maroc : maquillage mariée, essai, soirée, shooting photo et formations. Devis personnalisé selon vos besoins.",
+    "Tarifs des prestations de Tyma, makeup artist professionnelle au Maroc : maquillage mariée, soirée, shooting photo et formations. Devis personnalisé selon vos besoins.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     url: PAGE_URL,
     title: "Tarifs Maquillage Mariée & Événement | Tyma Makeup Artist",
-    description: "Tarifs des prestations de Tyma : maquillage mariée, essai, soirée, shooting photo et formations.",
+    description: "Tarifs des prestations de Tyma : maquillage mariée, soirée, shooting photo et formations.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Tyma — Tarifs maquillage" }],
   },
 };
 
 const SERVICES = [
-  { name: "Maquillage Mariée", detail: "Essai inclus, jour J, longue tenue garantie 12-16h" },
-  { name: "Essai Maquillage", detail: "Séance dédiée avant le jour J (~2h)" },
+  { name: "Maquillage Mariée", detail: "Jour J, longue tenue garantie 12-16h" },
   { name: "Maquillage Soirée / Invitée", detail: "Gala, fiançailles, cérémonie" },
   { name: "Shooting Photo", detail: "Maquillage photogénique studio ou extérieur" },
   { name: "Formation Maquillage", detail: "Individuelle ou en groupe, tous niveaux" },

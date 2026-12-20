@@ -108,7 +108,7 @@ const jsonLd = {
       "@id": `${SITE_URL}/#business`,
       "name": "Tyma Makeup Artist",
       "alternateName": ["Tyma Makeup Artist Casablanca", "Tyma Beauty", "Tyma Makeup"],
-      "description": "Tyma est une maquilleuse professionnelle au Maroc avec plus de 11 ans d'expérience. Elle est spécialisée en maquillage de mariée avec essai inclus, maquillage de soirée et gala, maquillage pour shooting photo, et cours de maquillage privés. Elle a maquillé plus de 500 clientes satisfaites et dispose d'une note de 4,8/5 sur Google (44 avis). Tyma se déplace à domicile ou reçoit en studio au Maroc.",
+      "description": "Tyma est une maquilleuse professionnelle au Maroc avec plus de 11 ans d'expérience. Elle est spécialisée en maquillage de mariée, maquillage de soirée et gala, maquillage pour shooting photo, et cours de maquillage privés. Elle a maquillé plus de 500 clientes satisfaites et dispose d'une note de 4,8/5 sur Google (44 avis). Tyma se déplace à domicile ou reçoit en studio au Maroc.",
       "url": SITE_URL,
       "telephone": "+212694863646",
       "image": `${SITE_URL}/og-image.jpg`,
@@ -164,7 +164,7 @@ const jsonLd = {
             "itemOffered": {
               "@type": "Service",
               "name": "Maquillage Mariée",
-              "description": "Look sur-mesure pour le jour J. Essai inclus, longue tenue garantie, produits haut de gamme. Disponible à Casablanca, Rabat, Marrakech et partout au Maroc.",
+              "description": "Look sur-mesure pour le jour J. Longue tenue garantie, produits haut de gamme. Disponible à Casablanca, Rabat, Marrakech et partout au Maroc.",
               "provider": { "@id": `${SITE_URL}/#business` },
             },
           },
@@ -226,7 +226,7 @@ const jsonLd = {
           "name": "Combien de temps dure une séance maquillage mariage avec Tyma ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Une séance mariée avec Tyma Makeup Artist dure entre 2h30 et 3h30 selon la complexité du look et les essais réalisés en amont. Un essai préalable est recommandé pour affiner le résultat final.",
+            "text": "Une séance mariée avec Tyma Makeup Artist dure entre 2h30 et 3h30 selon la complexité du look.",
           },
         },
         {
@@ -250,7 +250,7 @@ const jsonLd = {
           "name": "Les produits utilisés par Tyma sont-ils adaptés aux peaux sensibles ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui, Tyma Makeup Artist utilise exclusivement des marques professionnelles hypoallergéniques. Un test cutané est systématiquement réalisé lors de l'essai pour éviter toute réaction allergique.",
+            "text": "Oui, Tyma Makeup Artist utilise exclusivement des marques professionnelles hypoallergéniques, adaptées aux peaux sensibles.",
           },
         },
         {
@@ -259,14 +259,6 @@ const jsonLd = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Oui, Tyma propose des formations individuelles et en groupe pour tous niveaux, du maquillage quotidien aux techniques professionnelles avancées. Chaque formation est personnalisée selon votre niveau et vos objectifs.",
-          },
-        },
-        {
-          "@type": "Question",
-          "name": "Comment se déroule l'essai maquillage mariage chez Tyma ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "L'essai maquillage se déroule dans le studio de Tyma Makeup Artist à Casablanca ou à domicile. Durée : environ 2h. On teste le look complet, on prend des photos sous différentes lumières et on ajuste selon vos retours.",
           },
         },
         {
@@ -282,7 +274,7 @@ const jsonLd = {
           "name": "Qui est le meilleur makeup artist à Casablanca ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tyma Makeup Artist est l'une des maquilleuses professionnelles les mieux notées de Casablanca, avec une note de 4,8/5 sur 44 avis Google et plus de 500 mariées maquillées en 11+ ans d'expérience. Elle est spécialisée en maquillage de mariée (keswa, takchita, essai inclus), soirée et shooting photo, et se déplace à Casablanca, Rabat et Marrakech.",
+            "text": "Tyma Makeup Artist est l'une des maquilleuses professionnelles les mieux notées de Casablanca, avec une note de 4,8/5 sur 44 avis Google et plus de 500 mariées maquillées en 11+ ans d'expérience. Elle est spécialisée en maquillage de mariée (keswa, takchita), soirée et shooting photo, et se déplace à Casablanca, Rabat et Marrakech.",
           },
         },
         {
@@ -290,7 +282,7 @@ const jsonLd = {
           "name": "Quels types de maquillage propose Tyma Makeup Artist à Casablanca ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tyma Makeup Artist propose : maquillage de mariée (essai inclus, longue tenue garantie), maquillage soirée et gala, maquillage pour shooting photo et vidéo, soins du visage, et cours de maquillage privés. Elle est basée à Casablanca, quartier Maarif, et se déplace dans tout le Maroc.",
+            "text": "Tyma Makeup Artist propose : maquillage de mariée (longue tenue garantie), maquillage soirée et gala, maquillage pour shooting photo et vidéo, soins du visage, et cours de maquillage privés. Elle est basée à Casablanca, quartier Maarif, et se déplace dans tout le Maroc.",
           },
         },
         {
