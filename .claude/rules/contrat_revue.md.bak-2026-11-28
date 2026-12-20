@@ -1,0 +1,21 @@
+# Contrat de tâche multi-modèles — tyma (générique, à adapter avec les règles du projet)
+
+## Tâche
+<1 phrase : revue | recherche | exécution | second avis> + périmètre (fichier/dossier).
+
+## Entrées
+Fichiers cibles + règles du projet (`.claude/rules/*.md`). Aucune donnée réelle, clé ou token fournis.
+
+## Règles non négociables
+- Revue/recherche : lecture seule. Exécution : uniquement via `executer.sh` (staging), jamais sur l'original.
+- Chaque remarque cite fichier:ligne ; statut vérifié | non vérifié.
+- Rien d'appliqué tel quel : tri par la session principale (confirmé / fausse alerte / à nuancer) → `journal_contre_avis.sh`.
+
+## Sortie
+Max 10 puces : bloquant / important / mineur, ou diff pour une exécution.
+
+## Critère de réussite
+Au moins 1 remarque confirmée, ou diff relu et appliqué par Claude ; sinon noté dans `matrice_modeles.md`.
+
+## Règles du projet
+Voir `CLAUDE.md` (Hard Rules) et `.claude/rules/hard-rules.md` : à citer dans chaque remarque concernée.

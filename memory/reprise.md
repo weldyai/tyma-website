@@ -46,3 +46,5 @@ Facebook = `tymamakeupartist` (vérifié Chrome ; `beautytyma` indisponible), CL
 
 ## UX mobile + perf (14/11 soir)
 Commits 6c1f3e6 (UX mobile-first, 11+ ans), c21a7da (vidéo hero après load/selon écran, marquee via optimiseur Next), puis hero-in CSS (titre hero sans JS). Lighthouse mobile prod : perf 44→75 (simulation), réel devtools ~98 / LCP 1,8 s. Reste : contraste or (accord Brahim), aria/focus, hiérarchie CTA (WhatsApp > Appeler), GTM/FB pixel différés, GBP + Instagram « 11+ ans ». Photos = vraies modèles (ne pas les traiter de génériques).
+
+**Prochaine action (au 14/11/2026)** : 1) vérifier déploiement Vercel de `c8918c8` ; 2) à valider par Brahim : contraste or (palette), aria/focus, hiérarchie CTA ; 3) hors code : GBP + Instagram « 11+ ans », re-test Lighthouse prod ; 4) GSC vers le 5/12.

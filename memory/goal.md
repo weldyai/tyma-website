@@ -1,28 +1,22 @@
 # Goal actif
 
-**Statut** : atteint (14/11/2026), non commité
+**Statut** : en cours (itération 1, 23/11/2026)
 
 ## Objectif
-Solder le reste à faire côté code Tyma après l'audit SEO/GEO.
+Identifier le style de mannequins de Tyma (@tymabeauty) et le comparer à celui de makeup artists et négafas populaires au Maroc, puis mettre à jour l'aperçu visuel avec photos et liens.
 
 ## Critère de fin
-1. Lien Facebook unique et cohérent (code `layout.tsx`/`social-config.ts` = CLAUDE.md = vérifié en ligne).
-2. Avatars Unsplash des témoignages (`app/page.tsx:1204`, seule URL Unsplash restante) : remplacés par des initiales/monogrammes (aucune photo réelle fournie) — ou laissés si Brahim refuse.
-3. Vérifs techniques vertes : `npx tsc --noEmit`, `npm run build`, `/llms.txt`, `/sitemap.xml`, `/formation-maquillage-casablanca` = 200 en prod.
+1. `design/recherche-modeles/analyse-comparative.md` : style Tyma vs ≥5 makeup artists vs ≥3 négafas (mannequins récurrentes, esthétique, points communs/écarts) + recommandation de profil.
+2. ≥10 mannequins pros (pas actrices/influenceuses) listées avec lien Instagram ou portfolio, dans `candidates.csv`.
+3. `apercu.html` régénérée : photos affichées (fichiers locaux téléchargés) + liens cliquables, 0 image cassée.
 
 ## Périmètre
-Autorisé : `app/page.tsx`, `app/layout.tsx`, `lib/social-config.ts`, `CLAUDE.md`, `memory/`. Interdit : commit/push, `wedding-bg.mp4`, palette, polices, Opus, prix, inventer avis/photos.
+Autorisé : `design/recherche-modeles/` (fichiers + dossier `photos/`), Apify (plafond 3 $), Chrome en lecture, comptes publics uniquement. Interdit : message à une mannequin, publication en ligne, commit/push, Opus, site Tyma, données privées.
 
 ## Budget
-5 itérations, checkpoint à la 3.
-
-## Vérificateur
-tsc + build + curl prod ; `code-review` sur le diff.
+5 itérations, checkpoint à l'itération 3. Vérificateur : `controle-rendu-agent` (apercu.html) + comptage CSV/liens par commande.
 
 ## Journal
-1. Facebook vérifié via Chrome : `facebook.com/tymamakeupartist/` = page active (20 K followers, post il y a 3 jours, « Formatrice Global Beauty Academy ») ; `beautytyma` = contenu indisponible. Code déjà correct ; CLAUDE.md corrigé. Critère 1 atteint. Reste : avatars Unsplash (2), vérifs tsc/build/prod (3).
-
-2. Avatars témoignages : `img` Unsplash retirés, monogramme initiale (or/`--s1`) dans `app/page.tsx` ; 0 occurrence `unsplash` dans `app/`. tsc OK, build OK, prod : llms.txt / sitemap.xml / formation = 200.
-
-## Résultat
-Critère atteint. Non commité (attente accord). Reste hors code : GBP, vraies photos portrait/galerie si besoin, suivi GSC ~5/12.
+(vide)
+- It.1 (23/11) : scraping fait (Apify ~1,5 $ cumulé). @tymabeauty : 40 posts, 0 mannequin pro — ce sont de vraies mariées clientes (photos de jour J, Casablanca). Collaborateurs récurrents = négafas, coiffeuses, photographes (voir `design/recherche-modeles/analyse-comparative.md`). Hashtags négafa/MUA scrapés (150 posts). Écart restant : photos locales, mannequins pros par compte, analyse écrite finale, apercu.html. Datasets Apify : Tyma `PaNlSTsTjRAEcT9RG`, hashtags négafa/MUA `7sJdnu1zJMTgR93Gh`.
+- It.1 bis (23/11) : contacts mannequins pros/émergentes ajoutés (`contacts-mannequins.md`, `candidates.csv`, `apercu.html` régénérée avec photos locales). Brahim : « pas convaincant » → manque de profils + mauvais style (pas mariée/caftan) ; piste retenue : couturières/Caftan Week → modèles taguées + filtre Haiba caftan. Reprise détaillée : `design/recherche-modeles/memory/reprise.md`.

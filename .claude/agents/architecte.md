@@ -1,6 +1,6 @@
 ---
 name: architecte
-model: opus
+model: sonnet
 description: >
   Architecte technique senior. Décisions de structure, choix de stack, patterns,
   performance système, scalabilité. Invoquer pour tout choix structurel ou problème bloquant complexe.
