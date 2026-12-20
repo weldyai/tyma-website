@@ -1,1 +1,0 @@
-/Users/brahimamdouy/.claude/knowledge/expertise/nextjs-patterns.md

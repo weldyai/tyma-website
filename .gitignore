@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# liens vers ~/.claude/knowledge (locaux)
+.claude/memory/expertise/client-preferences.md
+.claude/memory/expertise/design-patterns.md
+.claude/memory/expertise/nextjs-patterns.md
+.claude/memory/expertise/seo-patterns.md
