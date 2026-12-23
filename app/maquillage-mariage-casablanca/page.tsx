@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LandingHeader } from "@/components/LandingHeader";
 import { LandingFooter } from "@/components/LandingFooter";
 import Link from "next/link";
+import Image from "next/image";
 import { WHATSAPP, PHONE_TEL } from "@/lib/social-config";
 
 const SITE_URL = "https://www.tymamakeupartist.com";
@@ -43,6 +44,20 @@ const breadcrumbLd = {
 const FAQS = [
   { q: "Tyma se déplace-t-elle pour le maquillage de mariée à Casablanca ?", a: "Oui, Tyma se déplace à domicile ou sur le lieu de l'événement à Casablanca et ses environs." },
   { q: "Combien de temps tient le maquillage de mariée ?", a: "Le maquillage est conçu pour tenir de 12 à 16h, de quoi traverser une longue journée de mariage traditionnel." },
+  { q: "Quel est le prix d'un maquillage de mariée à Casablanca avec Tyma ?", a: "Le tarif est établi sur devis gratuit. Il dépend du type de prestation, de la complexité du look et du lieu. Envoyez la date et le lieu de l'événement sur WhatsApp." },
+];
+
+const REALISATIONS = [
+  { src: "/gallery/hero-2.jpg", alt: "Mariée marocaine en tenue bordeaux et couronne dorée, maquillée par Tyma" },
+  { src: "/gallery/hero-1.jpg", alt: "Mariée en tenue blanche et diadème, maquillée par Tyma" },
+  { src: "/gallery/hero-3.jpg", alt: "Mariée en caftan brodé or et vert, maquillée par Tyma" },
+];
+
+const DEVIS = [
+  { title: "La prestation", text: "Mariée, soirée ou invitée, shooting photo : chaque format demande un temps et une préparation différents." },
+  { title: "La complexité du look", text: "Une séance mariée dure entre 2h30 et 3h30 selon le look souhaité." },
+  { title: "Le lieu", text: "Des frais de déplacement peuvent s'appliquer selon la distance." },
+  { title: "Le jour J", text: "Précisez le nombre de tenues et les retouches souhaitées pour obtenir un devis juste." },
 ];
 
 const faqLd = {
@@ -73,7 +88,7 @@ export default function CasablancaPage() {
               <span style={{ color: "var(--gold)", fontStyle: "italic" }}>pour votre mariage</span>
             </h1>
             <p className="text-base leading-relaxed max-w-2xl mb-8" style={{ color: "var(--t1)" }}>
-              Tyma est makeup artist professionnelle à Casablanca depuis plus de 11 ans, spécialisée
+              <Link href="/" className="underline" style={{ color: "var(--gold)" }}>Tyma</Link>{" "}est makeup artist professionnelle à Casablanca depuis plus de 11 ans, spécialisée
               dans le maquillage de mariée. Plus de 500 mariées sublimées, note 4,8/5 sur Google (44 avis).
               Déplacement à domicile ou sur le lieu de l&apos;événement à Casablanca et ses environs,
               maquillage longue tenue conçu pour résister 12 à 16h — du matin jusqu&apos;au bout de la nuit.
@@ -105,6 +120,19 @@ export default function CasablancaPage() {
           </div>
         </section>
 
+        <section className="py-20" style={{ background: "var(--s0)" }}>
+          <div className="max-w-4xl mx-auto px-5">
+            <h2 className="type-section mb-8" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
+              Réalisations mariée
+            </h2>
+            <div className="grid sm:grid-cols-3 gap-5">
+              {REALISATIONS.map((r) => (
+                <Image key={r.src} src={r.src} alt={r.alt} width={600} height={800} sizes="(min-width: 640px) 33vw, 100vw" className="w-full h-auto rounded-2xl" />
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="py-20" style={{ background: "var(--s1)" }}>
           <div className="max-w-4xl mx-auto px-5">
             <h2 className="type-section mb-6" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
@@ -120,6 +148,22 @@ export default function CasablancaPage() {
         </section>
 
         <section className="py-20" style={{ background: "var(--s0)" }}>
+          <div className="max-w-4xl mx-auto px-5">
+            <h2 className="type-section mb-8" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
+              Ce qui fait varier votre devis
+            </h2>
+            <div className="grid sm:grid-cols-2 gap-5">
+              {DEVIS.map((d) => (
+                <div key={d.title} className="service-card !p-6 !rounded-2xl">
+                  <h3 className="text-base font-semibold mb-2" style={{ color: "var(--t0)", fontFamily: "var(--font-display)" }}>{d.title}</h3>
+                  <p className="text-sm leading-relaxed" style={{ color: "var(--t1)" }}>{d.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="py-20" style={{ background: "var(--s1)" }}>
           <div className="max-w-3xl mx-auto px-5 text-center">
             <h2 className="type-section mb-4" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
               Réservez votre date à Casablanca
@@ -132,7 +176,7 @@ export default function CasablancaPage() {
           </div>
         </section>
 
-        <section className="py-20" style={{ background: "var(--s1)" }}>
+        <section className="py-20" style={{ background: "var(--s0)" }}>
           <div className="max-w-4xl mx-auto px-5">
             <h2 className="type-section mb-8" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
               Questions fréquentes

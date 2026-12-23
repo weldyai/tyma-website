@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useScroll, useSpring, useTransform } from "framer-motion";
+import { HOME_FAQ_LD } from "@/lib/home-faq-ld";
 import React, { useRef, useState, useEffect } from "react";
 import { NumberTicker }          from "@/components/magicui/number-ticker";
 import { AnimatedGradientText }  from "@/components/magicui/animated-gradient-text";
@@ -1598,6 +1599,7 @@ function AvailabilityFloat() {
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_FAQ_LD) }} />
       <ScrollProgress />
       <Header />
       <main>
