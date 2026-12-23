@@ -1517,6 +1517,7 @@ function Footer() {
             { href: "/maquillage-mariage-casablanca", label: "Maquillage Mariage Casablanca" },
             { href: "/maquillage-mariage-rabat", label: "Maquillage Mariage Rabat" },
             { href: "/wedding-makeup-marrakech", label: "Wedding Makeup Marrakech" },
+            { href: "/formation-maquillage-casablanca", label: "Formation Maquillage Casablanca" },
             { href: "/tarifs", label: "Tarifs" },
           ].map((l) => (
             <a key={l.href} href={l.href} className="text-xs inline-block py-3 transition-colors hover:text-[var(--gold-pale)]" style={{ color: "var(--s4)" }}>
