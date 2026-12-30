@@ -1529,7 +1529,7 @@ function Footer() {
         <div className="gold-line mb-8" />
 
         <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs" style={{ color: "var(--s4)" }}>
-          <span>© 2026 Tyma Makeup Artist. Tous droits réservés.</span>
+          <span suppressHydrationWarning>© {new Date().getFullYear()} Tyma Makeup Artist. Tous droits réservés.</span>
           <span>Designé avec soin ✦</span>
         </div>
       </div>
