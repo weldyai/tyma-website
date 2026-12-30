@@ -43,6 +43,9 @@ const breadcrumbLd = {
 const FAQS = [
   { q: "Is Tyma available for destination weddings in Marrakech?", a: "Yes, Tyma is available in Marrakech for destination weddings, including riad and hotel weddings." },
   { q: "How long does the bridal makeup last?", a: "The makeup is built to last 12 to 16 hours, through heat, dancing and long wedding days." },
+  { q: "How much time should I plan on the wedding day?", a: "A bridal session takes between 2.5 and 3.5 hours, depending on the look. Count backwards from the time you need to be ready." },
+  { q: "Are there travel fees for Marrakech?", a: "Travel fees may apply depending on the distance. Ask for your quote on WhatsApp and mention the exact venue." },
+  { q: "I live abroad. Can we prepare from a distance?", a: "Yes. Send your date, venue, outfits and inspiration photos on WhatsApp. Tyma speaks French, Arabic and English." },
 ];
 
 const faqLd = {
@@ -107,6 +110,30 @@ export default function MarrakechPage() {
           </section>
 
           <section className="py-20" style={{ background: "var(--s0)" }}>
+            <div className="max-w-4xl mx-auto px-5">
+              <h2 className="type-section mb-6" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
+                Planning a wedding in Marrakech
+              </h2>
+              <p className="text-base leading-relaxed max-w-2xl mb-8" style={{ color: "var(--t1)" }}>
+                Tyma is based in Casablanca, about 240 km from Marrakech. Share your date, your venue and the time you
+                need to be ready when you book, so travel can be planned around your day.
+              </p>
+              <div className="grid sm:grid-cols-3 gap-5">
+                {[
+                  { title: "Riads in the Medina", text: "Many Medina riads cannot be reached by car. Send the meeting point and walking directions ahead of time." },
+                  { title: "Palmeraie, Hivernage, Guéliz", text: "For a villa or hotel wedding, send the address and how to get in, and set aside a room with good light." },
+                  { title: "Summer weddings", text: "Summer days in Marrakech are very hot. Get ready in a cool room and tell Tyma if the celebration is outdoors." },
+                ].map((f) => (
+                  <div key={f.title} className="service-card !p-6 !rounded-2xl">
+                    <h3 className="text-base font-semibold mb-2" style={{ color: "var(--t0)", fontFamily: "var(--font-display)" }}>{f.title}</h3>
+                    <p className="text-sm leading-relaxed" style={{ color: "var(--t1)" }}>{f.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          <section className="py-20" style={{ background: "var(--s1)" }}>
             <div className="max-w-3xl mx-auto px-5 text-center">
               <h2 className="type-section mb-4" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
                 Book your Marrakech wedding date
@@ -119,7 +146,7 @@ export default function MarrakechPage() {
             </div>
           </section>
 
-          <section className="py-20" style={{ background: "var(--s1)" }}>
+          <section className="py-20" style={{ background: "var(--s0)" }}>
             <div className="max-w-4xl mx-auto px-5">
               <h2 className="type-section mb-8" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
                 Frequently asked questions

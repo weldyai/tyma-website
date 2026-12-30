@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 const SITE_URL = "https://www.tymamakeupartist.com";
 
-const LAST_MODIFIED = "2026-11-14";
+const LAST_MODIFIED = "2026-12-30";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

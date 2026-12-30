@@ -24,7 +24,13 @@ export function NumberTicker({
   const motionValue = useMotionValue(0);
   const spring = useSpring(motionValue, { damping: 60, stiffness: 100 });
   const isInView = useInView(ref, { once: true, margin: "-100px" });
-  const [display, setDisplay] = useState("0");
+  const [display, setDisplay] = useState(() => value.toFixed(decimalPlaces));
+
+  useEffect(() => {
+    if (ref.current && ref.current.getBoundingClientRect().top > window.innerHeight) {
+      setDisplay((0).toFixed(decimalPlaces));
+    }
+  }, [decimalPlaces]);
 
   useEffect(() => {
     if (isInView) motionValue.set(value);

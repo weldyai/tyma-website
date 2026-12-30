@@ -26,7 +26,7 @@ export const HOME_FAQ_LD = {
       "name": "Faut-il réserver à l'avance pour un maquillage de mariage ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolument. Tyma Makeup Artist travaille exclusivement sur rendez-vous. Les dates de mariage se réservent 3 à 6 mois à l'avance. Pour la saison 2026, l'agenda est presque complet. Contactez Tyma dès que votre date est fixée via WhatsApp.",
+        "text": "Absolument. Tyma Makeup Artist travaille exclusivement sur rendez-vous. Les dates de mariage se réservent 3 à 6 mois à l'avance. Les réservations pour la saison 2027 sont ouvertes. Contactez Tyma dès que votre date est fixée via WhatsApp.",
       },
     },
     {

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: "%s | Tyma Makeup Artist",
   },
   description:
-    "Tyma, makeup artist à Casablanca — note 4,8/5 (44 avis Google). Maquillage mariée, soirée, shooting photo et cours privés à Casablanca, Rabat, Marrakech. 11+ ans d'expérience, 500+ clientes satisfaites.",
+    "Makeup artist à Casablanca, 4,8/5 sur Google (44 avis). Maquillage mariée, soirée, shooting et cours privés. Rabat et Marrakech sur rendez-vous.",
   authors: [{ name: "Tyma Makeup Artist" }],
   creator: "Tyma Makeup Artist",
   publisher: "Tyma Makeup Artist",
@@ -120,8 +120,9 @@ const jsonLd = {
       "paymentAccepted": "Cash, Virement bancaire",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Bd Abou Bakr Al Kadiri panorama offices immeuble 3 office numéro 6",
+        "postalCode": "20200",
         "addressLocality": "Casablanca",
-        "addressRegion": "Grand Casablanca",
         "addressCountry": "MA",
         "description": "Quartier Sidi Maârouf, Casablanca",
       },

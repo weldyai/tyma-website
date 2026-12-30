@@ -102,7 +102,6 @@ const GUIDE_ROWS = [
 ];
 
 const SEASONS = [
-  { year: "2026", label: "Presque complet", pct: 90, color: "#F5793A", glow: "rgba(245,121,58,0.5)" },
   { year: "2027", label: "Réservations ouvertes", pct: 20, color: "#25D366", glow: "rgba(37,211,102,0.5)" },
 ];
 

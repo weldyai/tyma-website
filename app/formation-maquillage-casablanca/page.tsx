@@ -133,13 +133,18 @@ export default function FormationMaquillageCasablancaPage() {
               {[
                 { title: "11+ ans d'expérience", text: "Plus de onze ans de pratique professionnelle du maquillage à Casablanca." },
                 { title: "100+ maquilleuses formées", text: "Une expérience concrète de la transmission, auprès de profils variés." },
-                { title: "Global Beauty Academy", text: "Tyma est propriétaire de Global Beauty Academy, centre de formation maquillage et coiffure à Casablanca." },
+                { title: "Global Beauty Academy", text: "Tyma est propriétaire de Global Beauty Academy, centre de formation maquillage et coiffure à Casablanca.", href: "https://www.globalbeautyacademy.ma/" },
                 { title: "500+ mariées", text: "Un savoir-faire éprouvé sur le terrain, que vous retrouvez dans l'enseignement." },
                 { title: "4,8/5 sur 44 avis Google", text: "Une réputation confirmée par les avis de ses clientes." },
               ].map((f) => (
                 <div key={f.title} className="service-card !p-6 !rounded-2xl">
                   <h3 className="text-base font-semibold mb-2" style={{ color: "var(--t0)", fontFamily: "var(--font-display)" }}>{f.title}</h3>
                   <p className="text-sm leading-relaxed" style={{ color: "var(--t1)" }}>{f.text}</p>
+                  {f.href && (
+                    <a href={f.href} target="_blank" rel="noopener" className="inline-block mt-3 text-sm underline" style={{ color: "var(--gold)" }}>
+                      Voir Global Beauty Academy
+                    </a>
+                  )}
                 </div>
               ))}
             </div>

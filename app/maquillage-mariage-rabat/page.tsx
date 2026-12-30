@@ -43,6 +43,9 @@ const breadcrumbLd = {
 const FAQS = [
   { q: "Tyma se déplace-t-elle à Rabat ?", a: "Oui, basée à Casablanca, Tyma se déplace à Rabat, Salé et Témara, à domicile ou sur le lieu de l'événement." },
   { q: "Combien de temps tient le maquillage de mariée ?", a: "Le maquillage est conçu pour tenir de 12 à 16h, de quoi traverser une longue journée de mariage traditionnel." },
+  { q: "Combien de temps prévoir pour la mise en beauté le jour J ?", a: "Une séance mariée dure entre 2h30 et 3h30 selon la complexité du look. Partez de l'heure à laquelle vous devez être prête et comptez à rebours." },
+  { q: "Y a-t-il des frais de déplacement pour Rabat ?", a: "Des frais de déplacement peuvent s'appliquer selon la distance. Demandez votre devis sur WhatsApp en précisant le lieu exact." },
+  { q: "Quand réserver pour un mariage à Rabat ?", a: "Les dates de mariage se réservent 3 à 6 mois à l'avance. Les réservations pour la saison 2027 sont ouvertes." },
 ];
 
 const faqLd = {
@@ -92,7 +95,7 @@ export default function RabatPage() {
             </h2>
             <div className="grid sm:grid-cols-2 gap-5">
               {[
-                { title: "Déplacement à Rabat et environs", text: "Studio à domicile ou sur le lieu de l'événement, à Rabat, Salé et Témara. Frais de déplacement selon la distance." },
+                { title: "Déplacement à Rabat et environs", text: "À domicile ou sur le lieu de l'événement, à Rabat, Salé et Témara. Des frais de déplacement peuvent s'appliquer selon la distance." },
                 { title: "Maîtrise du mariage marocain traditionnel", text: "Keswa, takchita, changements de tenues et codes de la mariée marocaine parfaitement maîtrisés." },
                 { title: "Deux styles au choix", text: "Glamour oriental chargé et nacré, ou soft glam naturel et lumineux — selon votre personnalité." },
               ].map((f) => (
@@ -106,6 +109,30 @@ export default function RabatPage() {
         </section>
 
         <section className="py-20" style={{ background: "var(--s0)" }}>
+          <div className="max-w-4xl mx-auto px-5">
+            <h2 className="type-section mb-6" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
+              Préparer votre mariage à Rabat
+            </h2>
+            <p className="text-base leading-relaxed max-w-2xl mb-8" style={{ color: "var(--t1)" }}>
+              Environ 90 km séparent Casablanca de Rabat par l&apos;autoroute. Le trajet se prévoit dès la réservation :
+              indiquez la date, le lieu exact (domicile, villa, salle ou hôtel) et l&apos;heure à laquelle vous devez être prête.
+            </p>
+            <div className="grid sm:grid-cols-3 gap-5">
+              {[
+                { title: "À Rabat", text: "Agdal, Hay Riad, Souissi, Hassan ou un autre quartier : précisez l'adresse et les conditions d'accès pour caler l'heure d'arrivée." },
+                { title: "À Salé et Témara", text: "Les deux villes voisines sont aussi desservies, à domicile ou sur le lieu de la fête." },
+                { title: "Vos tenues et vos inspirations", text: "Envoyez sur WhatsApp les tenues prévues (keswa, takchita, caftan, robe) et quelques photos du rendu souhaité." },
+              ].map((f) => (
+                <div key={f.title} className="service-card !p-6 !rounded-2xl">
+                  <h3 className="text-base font-semibold mb-2" style={{ color: "var(--t0)", fontFamily: "var(--font-display)" }}>{f.title}</h3>
+                  <p className="text-sm leading-relaxed" style={{ color: "var(--t1)" }}>{f.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="py-20" style={{ background: "var(--s1)" }}>
           <div className="max-w-3xl mx-auto px-5 text-center">
             <h2 className="type-section mb-4" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
               Réservez votre date à Rabat
@@ -118,7 +145,7 @@ export default function RabatPage() {
           </div>
         </section>
 
-        <section className="py-20" style={{ background: "var(--s1)" }}>
+        <section className="py-20" style={{ background: "var(--s0)" }}>
           <div className="max-w-4xl mx-auto px-5">
             <h2 className="type-section mb-8" style={{ color: "var(--t0)", fontSize: "clamp(2rem, 3.5vw, 3rem)" }}>
               Questions fréquentes
